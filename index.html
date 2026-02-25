@@ -9,7 +9,6 @@
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background: #f0f2f5;
-      padding: 0;
       min-height: 100vh;
     }
     .topbar {
@@ -25,7 +24,7 @@
     .badge {
       background: #6366f1;
       color: white;
-      padding: 2px 8px;
+      padding: 2px 9px;
       border-radius: 4px;
       font-size: 11px;
       font-weight: 600;
@@ -36,24 +35,32 @@
       color: #92400e;
       padding: 10px 24px;
       font-size: 13px;
+      line-height: 1.5;
     }
-    .notice a { color: #b45309; }
+    .notice code {
+      background: #fef3c7;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-family: monospace;
+    }
     dora-metrics-dashboard {
       display: block;
-      padding: 0;
     }
   </style>
 </head>
 <body>
+
   <div class="topbar">
     <strong>📊 DORA Metrics Dashboard</strong>
     <span class="badge">Facets Web Component</span>
     <span style="margin-left:auto;opacity:.6;font-size:12px;">Local test page</span>
   </div>
+
   <div class="notice">
-    ℹ️ <strong>Note:</strong> API calls to <code>/praxis/*</code> require a valid Facets session cookie.
-    Test this component within the Facets platform or configure a local API proxy.
-    See the <a href="https://docs.facets.cloud" target="_blank">Facets docs</a> for more information.
+    <strong>ℹ Note:</strong>
+    API calls to <code>/praxis/*</code> require a valid Facets session cookie and a running Praxis backend.
+    If unavailable, the component automatically falls back to <code>/cc-ui/v1/clusters/*/deployments/*</code> APIs.
+    For best results, embed this component inside the Facets platform.
   </div>
 
   <dora-metrics-dashboard></dora-metrics-dashboard>
