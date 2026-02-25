@@ -58,9 +58,9 @@
 
   <div class="notice">
     <strong>ℹ Note:</strong>
-    API calls to <code>/praxis/*</code> require a valid Facets session cookie and a running Praxis backend.
-    If unavailable, the component automatically falls back to <code>/cc-ui/v1/clusters/*/deployments/*</code> APIs.
-    For best results, embed this component inside the Facets platform.
+    Projects and environments are loaded dynamically from <code>/cc-ui/v1/stacks/</code> and <code>/cc-ui/v1/stacks/{name}/clusters</code>.
+    Metrics use Praxis APIs (<code>/praxis/*</code>) when available, with automatic fallback to Facets native deployment APIs.
+    A valid Facets session cookie is required — embed inside the Facets platform for full functionality.
   </div>
 
   <dora-metrics-dashboard></dora-metrics-dashboard>
